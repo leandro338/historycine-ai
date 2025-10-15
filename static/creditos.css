@@ -1,0 +1,182 @@
+/* ================= VARIÁVEIS ================= */
+:root {
+  --dourado: #f5d26b;
+  --vermelho-escuro: #8c1a1a;
+  --preto-suave: #0b0b0c;
+  --cinza-escuro: #1b1b1d;
+  --texto-branco: #f7f7f7;
+  --sombra: rgba(0, 0, 0, 0.5);
+}
+
+
+/* Logo + Título */
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo-title .logo {
+  height: 70px;
+  width: auto;
+}
+header h1 {
+  color: var(--texto-branco);
+  font-size: 24px;
+  -webkit-text-stroke: 0.5px #000;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* ================= KEBAB MENU ================= */
+.kebab-menu {
+  position: relative;
+  cursor: pointer;
+}
+.kebab-icon {
+  font-size: 24px;
+  user-select: none;
+  color: var(--texto-branco);
+}
+.kebab-dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 28px;
+  background: var(--preto-suave);
+  border: 1px solid var(--dourado);
+  border-radius: 6px;
+  min-width: 160px;
+  z-index: 2000;
+  text-align: left;
+  box-shadow: 0 4px 12px var(--sombra);
+}
+.kebab-dropdown a {
+  display: block;
+  padding: 8px 12px;
+  color: var(--dourado);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.kebab-dropdown a:hover {
+  background: var(--dourado);
+  color: #000;
+}
+.kebab-menu:hover .kebab-dropdown {
+  display: block;
+}
+
+/* ================= SEÇÃO CRÉDITOS ================= */
+#creditos {
+  margin-top: 0px; /* para compensar header fixo */
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+/* TÍTULO DA SEÇÃO */
+#creditos h3 {
+  color: var(--dourado);
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px rgba(245, 210, 107, 0.7);
+  -webkit-text-stroke: 0.5px #000;
+  text-align: center;
+}
+
+/* CARD ÚNICO */
+.card-unico {
+  background: rgba(30, 30, 30, 0.85); /* semitransparente */
+  padding: 30px;
+  border-radius: 12px;
+  border: 2px solid var(--dourado);
+  box-shadow: 0 4px 12px var(--sombra);
+  color: var(--texto-branco);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.card-unico:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px var(--sombra);
+  background: rgba(40, 40, 40, 0.95);
+}
+
+.card-unico h4 {
+  color: var(--dourado);
+  font-size: 20px;
+  margin-bottom: 10px;
+  -webkit-text-stroke: 0.5px #000;
+  text-shadow: 0 0 6px rgba(245, 210, 107, 0.5);
+}
+
+.card-unico p {
+  line-height: 1.6;
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.card-unico a {
+  color: var(--dourado);
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+.card-unico a:hover {
+  color: #fff;
+  text-shadow: 0 0 6px var(--dourado);
+}
+
+/* ================= FOOTER ================= */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  border-top: 2px solid var(--vermelho-escuro);
+  color: var(--texto-branco);
+  text-shadow: 0 0 2px #000;
+  background: linear-gradient(to right, var(--cinza-escuro), #000);
+  box-shadow: 0 -2px 8px var(--sombra);
+  z-index: 1000;
+}
+
+/* ================= RESPONSIVO ================= */
+@media (max-width: 768px) {
+  .card-unico {
+    padding: 25px;
+    width: 95%;
+    max-width: 600px;
+  }
+
+  #creditos h3 {
+    font-size: 24px;
+  }
+
+  .card-unico p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-unico {
+    padding: 12px;
+    width: 100%;
+    max-width: 75vw;
+  }
+
+  #creditos h3 {
+    font-size: 20px;
+  }
+
+  .card-unico p {
+    font-size: 13px;
+  }
+}

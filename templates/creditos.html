@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Créditos - HistoryCine.IA</title>
+  <link rel="icon" href="{{ url_for('static', filename='icone.png') }}" type="image/png">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='creditos.css') }}">
+</head>
+<body>
+  <!-- Fundos animados -->
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo-title">
+      <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo IF" class="logo">
+      <h1>HistoryCine.IA</h1>
+    </div>
+
+    <nav>
+      <div class="kebab-menu">
+        <div class="kebab-icon">&#8942;</div>
+        <div class="kebab-dropdown">
+          <a href="{{ url_for('index') }}">Início</a>
+          <a href="{{ url_for('filmes') }}">Filmes Cadastrados</a>
+          <a href="{{ url_for('sobre') }}">Sobre</a>
+          <a href="{{ url_for('realidade') }}">Realidade em Filmes</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTEÚDO -->
+  <main>
+    <section id="creditos">
+      <h3>Créditos</h3>
+
+      <div class="card-unico">
+        <h4>Prof. Dr. Glauber da Rocha Balthazar</h4>
+        <p>IFSP - Câmpus Campinas - EBTT - Área de Informática / Computação</p>
+        <p>Email: <a href="mailto:glauber.balthazar@ifsp.edu.br">glauber.balthazar@ifsp.edu.br</a></p>
+        <p>Formação: Bacharel em Sistemas de Informação pela USP. Experiência em desenvolvimento de software, programação (Java, C, C++, SQL) e pesquisa em tecnologias aplicadas à agricultura e pecuária.</p>
+        <p>Links: 
+          <a href="https://www.researchgate.net/profile/Glauber-Da-Rocha-Balthazar-2" target="_blank">ResearchGate</a> |
+          <a href="http://lattes.cnpq.br/1724935313124948" target="_blank">Lattes</a> |
+          <a href="https://integra.ifsp.edu.br/p/glauber-da-rocha-balthazar" target="_blank">Integra IFSP</a> |
+          <a href="https://scholar.google.com/citations?user=xhuRIJQAAAAJ&hl=pt-BR&oi=ao" target="_blank">Google Acadêmico</a>
+        </p>
+      </div>
+
+      <div class="card-unico">
+        <h4>Márcio André Miranda</h4>
+        <p>Professor EBTT do Instituto Federal de São Paulo - Campus Campinas</p>
+        <p>Coordenador do Curso de Licenciatura em Química</p>
+        <p>Formação: Licenciado e Bacharel em Química</p>
+        <p>Email: 
+          <a href="mailto:m_amiranda@ifsp.edu.br">m_amiranda@ifsp.edu.br</a> / 
+          <a href="mailto:marcio4917@gmail.com">marcio4917@gmail.com</a>
+        </p>
+        <p>Instagram: <a href="https://www.instagram.com/mirandamarcioandre" target="_blank">@mirandamarcioandre</a></p>
+      </div>
+
+      <div class="card-unico">
+        <h4>Leandro de Oliveira Ventura</h4>
+        <p>Email: <a href="mailto:leandro.ventura@aluno.ifsp.edu.br">leandro.ventura@aluno.ifsp.edu.br</a></p>
+        <p>Instagram: @leandro.ventura_</p>
+        <p>Campus: Campinas SP</p>
+      </div>
+
+      <div class="card-unico">
+        <h4>Luiz Felipe Martins</h4>
+        <p>Email: <a href="mailto:martins.luiz1@aluno.ifsp.edu.br">martins.luiz1@aluno.ifsp.edu.br</a></p>
+        <p>Campus: Campinas SP</p>
+        <p>LinkedIn: <a href="http://www.linkedin.com/in/luiz-felipe-martins-47b387280" target="_blank">Perfil no LinkedIn</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 HistoryCine.IA — Todos os direitos reservados.
+  </footer>
+
+  <script src="{{ url_for('static', filename='interacao.js') }}"></script>
+  <script src="{{ url_for('static', filename='fundo.js') }}"></script>
+</body>
+</html>

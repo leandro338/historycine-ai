@@ -1,0 +1,195 @@
+/* ======================= BASE ======================= */
+:root {
+    --dourado: #f4d03f;
+    --cinza-escuro: #1c1c1c;
+    --cinza-claro: #2c2c2c;
+    --branco: #ffffff;
+    --verde: #27ae60;
+    --vermelho: #e74c3c;
+    --azul: #3498db;
+    --sombra: rgba(0, 0, 0, 0.7);
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding-top: 100px;
+    background: #111;
+    color: var(--branco);
+}
+
+/* ======================= HEADER ======================= */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 36px;
+    background: #000;
+    border-bottom: 2px solid var(--dourado);
+    z-index: 1000;
+    box-shadow: 0 2px 8px var(--sombra);
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-title .logo {
+    height: 70px;
+    width: auto;
+}
+
+header h1 {
+    color: var(--dourado);
+    margin: 0;
+    font-size: 28px;
+    -webkit-text-stroke: 0.5px #000;
+}
+
+/* ======================= NAV ======================= */
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--dourado);
+}
+
+/* ======================= HERO ======================= */
+.hero {
+    text-align: center;
+    padding: 60px 20px 40px 20px;
+    background: linear-gradient(to bottom, #111, #222);
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 6px 20px var(--sombra);
+}
+
+.hero h2 {
+    font-size: 36px;
+    color: var(--dourado);
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px var(--sombra);
+}
+
+.hero p {
+    font-size: 18px;
+    color: var(--branco);
+    line-height: 1.6;
+}
+
+/* ======================= GRID DE VÍDEOS ======================= */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 40px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.card {
+    background: var(--cinza-claro);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px var(--sombra);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 300px;
+}
+
+.card h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: var(--dourado);
+    transition: 0.3s;
+}
+
+.card p {
+    font-size: 14px;
+    flex-grow: 1;
+    color: #ddd;
+}
+
+.card a {
+    text-decoration: none;
+    background: var(--vermelho);
+    color: var(--branco);
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 15px;
+    display: inline-block;
+}
+
+.card a:hover {
+    background: var(--dourado);
+    color: #000;
+    box-shadow: 0 4px 12px var(--sombra);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px var(--sombra);
+}
+
+/* ======================= FOOTER ======================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    border-top: 2px solid var(--dourado);
+    color: var(--branco);
+    margin-top: 60px;
+}
+
+/* ======================= RESPONSIVO ======================= */
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .card h4 {
+        font-size: 18px;
+    }
+
+    .card p {
+        font-size: 13px;
+    }
+}
+
+/* Apenas no celular: tirar fundo preto do título e reduzir espaçamento */
+@media (max-width: 600px) {
+    .hero {
+        background: transparent !important;
+        box-shadow: none !important;
+        padding-top: 20px !important;
+        padding-bottom: 10px !important;
+        margin-top: 10px !important;
+        margin-bottom: 0 !important; /* reduz espaço do título para o primeiro card */
+    }
+}
+
+/* ======================= BACKGROUND IMAGES ======================= */
+.bg:nth-child(1) { background-image: url("bbb.jpg"); animation-delay: 0s; opacity: 1; animation-name: none; }
+.bg:nth-child(2) { background-image: url("aaa.jpg"); animation-delay: 20s; }
+.bg:nth-child(3) { background-image: url("hhh.webp"); animation-delay: 40s; }
+.bg:nth-child(4) { background-image: url("fff.jpg"); animation-delay: 60s; }
+.bg:nth-child(5) { background-image: url("lll.jpg"); animation-delay: 80s; }
+.bg:nth-child(6) { background-image: url("mmm.jpg"); animation-delay: 100s; }

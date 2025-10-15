@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explicação - Historycine.ia</title>
+  <link rel="icon" href="{{ url_for('static', filename='icone.png') }}" type="image/png">
+  <link rel="icon" href="{{ url_for('static', filename='img2.png') }}" type="image/png">
+  <link rel="stylesheet" href="{{ url_for('static', filename='explicacao.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+
+  <header>
+    <div class="logo-title">
+      <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo IF" class="logo">
+      <h1>Historycine.ia</h1>
+    </div>
+
+  </header>
+
+  <div class="anchor"></div>
+
+  <!-- CONTEÚDO -->
+  <main>
+    <section id="explicacao" class="card-unico">
+      <h3>🧠 Explicação do Modelo</h3>
+      <p>O modelo de Inteligência Artificial da <strong>Historycine.ia</strong> analisa descrições de cenas de filmes e classifica o nível de veracidade com 
+        base em critérios históricos.</p>
+        <p>
+        Para que a análise seja realizada, o usuário fornece informações detalhadas sobre o filme e a cena a ser avaliada: o nome do filme, uma breve descrição 
+        da cena, a percepção do contexto histórico e a estimativa pessoal de veracidade em porcentagem. Além disso, o usuário indica se as batalhas 
+        mostradas no filme são reais ou não dentro do contexto histórico. Com esses dados, o modelo de <strong>árvore de decisão</strong> realiza a 
+        classificação da cena em três níveis de realismo:
+        </p>
+        
+        <ul class="explicacao-lista">
+          <li>🔹 <strong>Muito Realista:</strong> A cena é historicamente coerente, respeitando fatos e acontecimentos reais.</li>
+          <li>🔹 <strong>Moderadamente Realista:</strong> A cena contém elementos plausíveis, mas apresenta pequenas imprecisões ou exageros criativos.</li>
+          <li>🔹 <strong>Pouco Realista:</strong> A cena apresenta exageros significativos ou incoerências históricas.</li>
+        </ul>
+        
+        <p>
+        Além da classificação automática, o sistema permite que o usuário forneça feedback sobre a coerência da análise. Esse retorno é registrado para aprimorar 
+        o modelo, tornando-o mais preciso e adaptado às percepções humanas. Esse ciclo de interação entre usuário e inteligência artificial é essencial para melhorar
+         continuamente a plataforma e garantir que a análise das cenas seja cada vez mais confiável.
+        </p>
+        
+        
+        <p class="highlight">
+            ✨ Em resumo, o <strong>HistoryCineAI</strong> coleta as informações (se há veracidade na batalha ou não, se há veracidade histórica ou não, e a porcentagem de veracidade 
+            que o usuário acha que se encaixa na cena do filme), processa os dados e apresenta o diagnóstico indicando se a cena é muito, moderadamente ou pouco realista.
+        </p>
+        
+        
+      <div class="voltar-container">
+        <a href="{{ url_for('index') }}" class="botao-voltar">⬅ Voltar ao Início</a>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Historycine.ia — Todos os direitos reservados.
+  </footer>
+
+  <script src="{{ url_for('static', filename='interacao.js') }}"></script>
+  <script src="{{ url_for('static', filename='fundo.js') }}"></script>
+</body>
+</html>

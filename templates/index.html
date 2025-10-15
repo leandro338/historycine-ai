@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HistoryCine.AI</title>
+  <link rel="icon" href="{{ url_for('static', filename='icone.png') }}" type="image/png">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- ======== CAMADAS DE FUNDO ======== -->
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+
+  <header>
+    <div class="logo-title">
+      <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo IF" class="logo">
+      <h1>HistoryCine.AI</h1>
+    </div>
+
+    <nav>
+      
+      <div class="kebab-menu">
+        <div class="kebab-icon">&#8942;</div>
+        <div class="kebab-dropdown">
+          <a href="{{ url_for('filmes') }}">Filmes Cadastrados</a>
+          <a href="{{ url_for('sobre') }}">Sobre</a>
+          <a href="{{ url_for('realidade') }}">Realidade em Filmes</a>
+          <a href="{{ url_for('creditos') }}">Créditos</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>O FUTURO DA ANÁLISE CINEMATOGRÁFICA</h2>
+    <p>Descubra o grau de realismo histórico de cenas de filmes com o poder da inteligência artificial.</p>
+
+    <div class="form-card">
+      <div class="explicacao-btn-container">
+        <a href="{{ url_for('explicacao') }}" class="explicacao-btn">❓ Explicação</a>
+      </div>
+
+      <form class="input-area" id="form-analise" enctype="multipart/form-data">
+        <label for="nomeFilme">Nome do Filme:</label>
+        <input type="text" id="nomeFilme" name="nomeFilme" required />
+        <label for="cena">Cena:</label>
+        <input type="text" id="cena" name="cena" required />
+        <label for="veracidade">Veracidade:</label>
+        <select id="veracidade" name="veracidade" required>
+          <option value="sim">Sim</option>
+          <option value="não">Não</option>
+        </select>
+        <label for="porcentagem">Porcentagem de Veracidade:</label>
+        <input type="number" id="porcentagem" name="porcentagem" min="0" max="100" placeholder="0 a 100%" required />
+        <label for="batalha">Batalha:</label>
+        <select id="batalha" name="batalha" required>
+          <option value="sim">Sim</option>
+          <option value="não">Não</option>
+        </select>
+        <label for="poster">Pôster do Filme:</label>
+        <input type="file" id="poster" name="poster" accept="image/*" required />
+        <button type="submit">Analisar Cena</button>
+      </form>
+    </div>
+
+    <div id="resultado"></div>
+  </section>
+
+  <div id="como-anchor" class="anchor"></div>
+
+  <section id="como">
+    <h3>Como Funciona?</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>🎞️ Upload da Cena</h4>
+        <p>O usuário descreve as informações do filme e cena.</p>
+      </div>
+      <div class="card">
+        <h4>🤖 Processamento por IA</h4>
+        <p>Os dados fornecidos são analisados pelo modelo treinado de árvore de decisão.</p>
+      </div>
+      <div class="card">
+        <h4>📊 Resultado Técnico</h4>
+        <p>Classificação em pouco, moderadamente ou muito realista com base nos dados fornecidos.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Historycine.ia — Todos os direitos reservados.
+  </footer>
+
+
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+  <script src="{{ url_for('static', filename='interacao.js') }}"></script>
+  <script src="{{ url_for('static', filename='fundo.js') }}"></script>
+</body>
+</html>

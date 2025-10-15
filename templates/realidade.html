@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HistoryCine.AI - Realidade em Filmes</title>
+  <link rel="icon" href="{{ url_for('static', filename='icone.png') }}" type="image/png">
+  <link rel="stylesheet" href="{{ url_for('static', filename='realidade.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+
+  <header>
+    <div class="logo-title">
+      <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo IF" class="logo">
+      <h1>HistoryCine.AI</h1>
+    </div>
+
+    <nav>
+      <div class="kebab-menu">
+        <div class="kebab-icon">&#8942;</div>
+        <div class="kebab-dropdown">
+          <a href="{{ url_for('index') }}">Inicio</a>
+          <a href="{{ url_for('filmes') }}">Filmes Cadastrados</a>
+          <a href="{{ url_for('sobre') }}">Sobre</a>
+          <a href="{{ url_for('creditos') }}">Créditos</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Aprenda Mais Sobre a Realidade em Filmes</h2>
+    <p>Explore análises detalhadas de filmes históricos, batalhas e precisão de figurinos por especialistas.</p>
+  </section>
+
+  <section id="videos">
+    <div class="grid">
+      <div class="card">
+        <h4>Especialista em Guerras Antigas Avalia 10 Táticas de Batalha</h4>
+        <p>Análise de 10 táticas de batalha em filmes e séries por especialista em guerra antiga.</p>
+        <a href="https://youtu.be/xPGdOXstSyk?si=Qq0Wm4Uu_QRKNs9K" target="_blank">Ver Vídeo</a>
+      </div>
+      <div class="card">
+        <h4>9 Cenas de Batalhas Avaliadas</h4>
+        <p>Análise de batalhas em filmes, com foco em realismo histórico.</p>
+        <a href="https://youtu.be/rYtI4ovU9KA?si=JkUdemnN_2bkGCVG" target="_blank">Ver Vídeo</a>
+      </div>
+      <div class="card">
+        <h4>Quando o Diretor Ignora a Precisão Histórica</h4>
+        <p>Discussão sobre filmes que não se preocupam com a fidelidade histórica.</p>
+        <a href="https://youtu.be/f0cTv-djvxg?si=JZmwIAlwMLx-qIL1" target="_blank">Ver Vídeo</a>
+      </div>
+      <div class="card">
+        <h4>Titanic: Quão Preciso é o Filme?</h4>
+        <p>Análise detalhada sobre a veracidade histórica do filme Titanic.</p>
+        <a href="https://youtu.be/2nPP24CDBrE?si=URD3hLetmLXM4VGO" target="_blank">Ver Vídeo</a>
+      </div>
+      <div class="card">
+        <h4>Top 30 Filmes Historicamente Precisos</h4>
+        <p>Lista dos 30 filmes mais fiéis à história.</p>
+        <a href="https://youtu.be/mesnc-zUDpY?si=35mMgv145aiRfUVX" target="_blank">Ver Vídeo</a>
+      </div>
+      <div class="card">
+        <h4>Dan Snow Avalia os Melhores Filmes Históricos</h4>
+        <p>Especialista em história avalia filmes históricos de destaque.</p>
+        <a href="https://youtu.be/vZ1d7ESdlZs?si=cLBtCKWUyA7RjzrX" target="_blank">Ver Vídeo</a>
+      </div>
+      <div class="card">
+        <h4>Top 10 Filmes Históricos Mais Imersivos</h4>
+        <p>Seleção dos filmes mais envolventes do ponto de vista histórico.</p>
+        <a href="https://youtu.be/BxHS3GGWIsc?si=6rQ5TJd6XmQNyl8i" target="_blank">Ver Vídeo</a>
+      </div>
+      <div class="card">
+        <h4>James Holland Analisa Filmes da Segunda Guerra</h4>
+        <p>Historiador da Segunda Guerra Mundial comenta sobre filmes do período.</p>
+        <a href="https://youtu.be/NrRTFMaL0LE?si=MY0SZSgFrvEzUlAo" target="_blank">Ver Vídeo</a>
+      </div>
+      <div class="card">
+        <h4>5 Filmes com Figurinos Historicamente Corretos</h4>
+        <p>Análise da fidelidade dos figurinos em filmes históricos.</p>
+        <a href="https://youtu.be/uPUCXnjtIlE?si=6AXnPZ95SH3T1AaF" target="_blank">Ver Vídeo</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 HistoryCine.AI — Todos os direitos reservados.
+  </footer>
+
+  <script src="{{ url_for('static', filename='interacao.js') }}"></script>
+  <script src="{{ url_for('static', filename='fundo.js') }}"></script>
+</body>
+</html>

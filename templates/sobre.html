@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre - Historycine.ia</title>
+  <link rel="icon" href="{{ url_for('static', filename='icone.png') }}" type="image/png">
+  <link rel="icon" href="{{ url_for('static', filename='logo.png') }}" type="image/png">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='sobre.css') }}">
+</head>
+<body>
+  <!-- HEADER FIXO IGUAL INDEX -->
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+  <div class="bg"></div>
+
+  <header>
+    <div class="logo-title">
+      <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo IF" class="logo">
+      <h1>Historycine.ia</h1>
+    </div>
+
+    <nav>
+    
+      <div class="kebab-menu">
+        <div class="kebab-icon">&#8942;</div>
+        <div class="kebab-dropdown">
+          <a href="{{ url_for('index') }}">Inicio</a>
+          <a href="{{ url_for('filmes') }}">Filmes Cadastrados</a>
+          <a href="{{ url_for('realidade') }}">Realidade em Filmes</a>
+          <a href="{{ url_for('creditos') }}">Créditos</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ANCHOR PARA HEADER FIXO -->
+  <div id="sobre-anchor" class="anchor"></div>
+
+  <main>
+    <section id="sobre" class="card-unico">
+      <h3>Sobre o Projeto</h3>
+      <p>
+        O <strong>HistoryCineAI</strong> é uma plataforma inovadora que une cinema, história e inteligência artificial para 
+        analisar o grau de veracidade histórica das cenas de filmes. Com o crescente interesse por produções cinematográficas 
+        que retratam eventos reais, torna-se cada vez mais importante oferecer ferramentas que permitam compreender onde a ficção 
+        se aproxima ou se distancia da realidade. O HistoryCineAI surge exatamente para preencher essa lacuna, proporcionando uma 
+        análise crítica e educativa das obras cinematográficas.
+        </p>
+        
+        <p>A finalidade principal do HistoryCineAI é oferecer aos usuários — estudantes, pesquisadores e professores — um método simples
+         e intuitivo para avaliar a precisão histórica das cenas de filmes. Ao registrar informações como o nome do filme, a descrição da cena, a 
+         percepção de veracidade histórica e se há veracidade em batalhas, o sistema utiliza um modelo de <strong>árvore de decisão</strong> 
+         treinado para classificar a cena em três categorias: <em>“Muito Realista”</em>, <em>“Moderadamente Realista”</em> ou <em>“Pouco Realista”</em>. 
+         Esse processo permite ao usuário não apenas se divertir com o cinema, mas também desenvolver uma percepção crítica sobre os elementos históricos 
+         representados nas produções.
+        </p>
+        
+        <p>
+        Além da análise automatizada, o HistoryCineAI valoriza a interação do usuário. Cada avaliação feita pelo usuário, seja concordando ou discordando 
+        da classificação da IA, é registrada e utilizada para aprimorar o modelo. Essa abordagem colaborativa garante que a inteligência artificial evolua 
+        continuamente, tornando suas avaliações cada vez mais precisas e confiáveis. Com isso, o HistoryCineAI se torna não apenas uma ferramenta de análise, 
+        mas também um sistema de aprendizado conjunto entre humanos e máquina.
+        </p>
+        
+        <p>
+        A importância do HistoryCineAI vai além da simples classificação de cenas. Ao fornecer informações detalhadas sobre a fidelidade histórica de 
+        filmes, a plataforma ajuda a conscientizar o público sobre a interpretação que o cinema faz da história. Ela auxilia estudantes a desenvolverem pensamento crítico 
+        e pesquisadores a identificarem possíveis distorções ou interpretações 
+        criativas em narrativas históricas. Dessa forma, o HistoryCineAI atua como uma ponte entre conhecimento e entretenimento, promovendo aprendizado e reflexão 
+        de maneira envolvente.
+        </p>
+        
+        <p>
+        O desenvolvimento do HistoryCineAI envolveu a utilização de tecnologias modernas, como <strong>Flask</strong> para a criação da interface web e <strong>
+          Machine Learning</strong> para a análise de dados. Cada detalhe do design e da experiência do usuário foi pensado para tornar a navegação intuitiva, 
+          leve e agradável, reforçando o caráter educativo da plataforma. O projeto demonstra que é possível aliar tecnologia, educação e arte em uma mesma solução, 
+          mostrando que o cinema pode ser mais do que entretenimento: ele pode ser uma ferramenta de aprendizado.
+        </p>
+        
+        <p class="highlight">
+        ✨ Em resumo, o HistoryCineAI transforma a maneira como interagimos com o cinema, permitindo que qualquer pessoa compreenda até que ponto as histórias contadas
+         nas telas refletem a realidade. Ele combina diversão, conhecimento e reflexão crítica, oferecendo uma experiência única que conecta história, tecnologia e 
+         cultura cinematográfica.
+        </p>
+        
+    </section>
+  </main>
+
+  <!-- FOOTER IGUAL INDEX -->
+  <footer>
+    © 2025 Historycine.ia — Todos os direitos reservados.
+  </footer>
+
+  <script src="{{ url_for('static', filename='interacao.js') }}"></script>
+  <script src="{{ url_for('static', filename='fundo.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+:root {
+  --header-height: 100px;
+
+  /* NOVA PALETA MODERNA */
+  --dourado: #f5d26b;
+  --vermelho-escuro: #8c1a1a;
+  --preto-suave: #0b0b0c;
+  --cinza-escuro: #1b1b1d;
+  --texto-branco: #f7f7f7;
+  --sombra: rgba(0, 0, 0, 0.5);
+}
+
+
+
+/* HEADER FIXO */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 36px;
+  background: linear-gradient(to right, var(--preto-suave), var(--cinza-escuro));
+  border-bottom: 2px solid var(--vermelho-escuro);
+  box-shadow: 0 2px 8px var(--sombra);
+  box-sizing: border-box;
+}
+
+/* Logo + Título */
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo-title .logo {
+  height: 70px;
+  width: auto;
+}
+header h1 {
+  color: var(--texto-branco);
+  font-size: 24px;
+  -webkit-text-stroke: 0.5px #000;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-right: 6px;
+}
+nav a {
+  color: var(--texto-branco);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  text-shadow: 0 0 3px #000;
+  white-space: nowrap;
+  padding-right: 6px;
+}
+nav a:hover {
+  color: var(--dourado);
+  text-shadow: 0 0 8px var(--dourado);
+}
+nav a::after {
+  content: "";
+  display: block;
+  height: 2px;
+  background: transparent;
+  transition: background 0.25s;
+}
+nav a:hover::after {
+  background: var(--dourado);
+}
+
+/* Kebab Menu */
+.kebab-menu {
+  position: relative;
+  cursor: pointer;
+}
+.kebab-icon {
+  font-size: 24px;
+  user-select: none;
+  color: var(--texto-branco);
+}
+.kebab-dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 28px;
+  background: var(--preto-suave);
+  border: 1px solid var(--dourado);
+  border-radius: 6px;
+  min-width: 160px;
+  z-index: 2000;
+  text-align: left;
+  box-shadow: 0 4px 12px var(--sombra);
+}
+.kebab-dropdown a {
+  display: block;
+  padding: 8px 12px;
+  color: var(--dourado);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.kebab-dropdown a:hover {
+  background: var(--dourado);
+  color: #000;
+}
+.kebab-menu:hover .kebab-dropdown {
+  display: block;
+}
+
+/* ==== SEÇÃO SOBRE ==== */
+#sobre {
+  background: rgba(15, 15, 15, 0.98); /* mais grosso/escuro */
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 0px; /* espaçamento do header fixo */
+  margin-bottom: 60px;
+  border: 1px solid var(--dourado);
+  box-shadow: 0 4px 12px var(--sombra);
+  max-width: 800px; /* reduzido para cortar as laterais */
+}
+#sobre h3 {
+  color: var(--dourado);
+  -webkit-text-stroke: 0.5px #000;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px rgba(245, 210, 107, 0.5);
+}
+#sobre p {
+  color: var(--texto-branco);
+  text-shadow: 1px 1px 3px #000;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 12px 0;
+}
+#sobre .highlight {
+  margin-top: 20px;
+  font-style: italic;
+  color: var(--dourado);
+  text-align: center;
+  font-weight: bold;
+  text-shadow: 0 0 6px rgba(245, 210, 107, 0.6);
+}
+
+/* CARD ÚNICO */
+.card-unico {
+  background: rgba(30, 30, 30, 0.98); /* mais grosso/escuro */
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid var(--dourado);
+  box-shadow: 0 4px 12px var(--sombra);
+  color: var(--texto-branco);
+  transition: 0.3s ease;
+  max-width: 800px; /* reduzido para cortar as laterais */
+}
+.card-unico:hover {
+  background: rgba(0, 0, 0, 0.95);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  transform: translateY(-4px);
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  border-top: 2px solid var(--vermelho-escuro);
+  color: var(--texto-branco);
+  text-shadow: 0 0 2px #000;
+  background: linear-gradient(to right, var(--cinza-escuro), #000);
+  box-shadow: 0 -2px 8px var(--sombra);
+  z-index: 1000;
+}
+
+/* BACKGROUND IMAGES */
+.bg:nth-child(1) { background-image: url("bbb.jpg"); animation-delay: 0s; opacity: 1; animation-name: none; }
+.bg:nth-child(2) { background-image: url("aaa.jpg"); animation-delay: 20s; }
+.bg:nth-child(3) { background-image: url("hhh.webp"); animation-delay: 40s; }
+.bg:nth-child(4) { background-image: url("fff.jpg"); animation-delay: 60s; }
+.bg:nth-child(5) { background-image: url("lll.jpg"); animation-delay: 80s; }
+.bg:nth-child(6) { background-image: url("mmm.jpg"); animation-delay: 100s; }
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+  :root { --header-height: 130px; }
+  header {
+    padding: 10px 20px;
+  }
+  nav {
+    gap: 12px;
+  }
+
+  /* Card preto mais largo e centralizado no celular */
+  #sobre,
+  .card-unico {
+    background: rgba(15, 15, 15, 0.98) !important;
+    box-shadow: 0 2px 8px var(--sombra) !important;
+    border: 1px solid var(--dourado) !important;
+    padding: 10px !important;
+    max-width: 90vw !important;
+    width: auto !important;
+    margin: 18px auto 50px auto !important;
+  }
+}
